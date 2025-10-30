@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Task Manager</title>
+  <link rel="stylesheet" href="./styles.css"/>
+</head>
+<body>
+  <header class="app-header">
+    <h1>Task Manager 📝</h1>
+  </header>
+
+  <main class="container">
+    <section class="add-section">
+      <form id="taskForm">
+        <input id="title" type="text" placeholder="Please enter your tasks..." required />
+        <button type="submit">Add Task</button>
+      </form>
+      <p id="error" class="error" hidden></p>
+    </section>
+
+    <section class="filters">
+      <button class="tab" data-filter="all" aria-selected="true">All</button>
+      <button class="tab" data-filter="pending" aria-selected="false">Pending</button>
+      <button class="tab" data-filter="completed" aria-selected="false">Completed</button>
+    </section>
+    <ul id="taskList" class="task-list"></ul>
+    <div id="empty" hidden>No tasks available.</div>
+  </main>
+
+  <script src="./app.js"></script>
+</body>
+</html>

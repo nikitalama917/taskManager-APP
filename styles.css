@@ -1,0 +1,128 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #c3cfcc;
+  color: #222;
+  margin: 0;
+  padding: 0;
+}
+
+header, footer {
+  text-align: center;
+  padding: 1em;
+  background: #4b5865;
+  color: rgb(190, 166, 166);
+}
+
+.container { max-width: 600px; margin: 20px auto; }
+.add-section, .filters, .stats {
+  margin-bottom: 20px;
+}
+
+#taskForm {
+  display: flex;
+  gap: 10px;
+}
+
+#taskForm input {
+  flex: 1;
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  display: inline-block;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+#taskForm button {
+  padding: 8px 16px;
+  background-color: rgb(97, 94, 94);
+  border: 2px solid rgb(20, 20, 20);
+  color: white;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 10px;
+}
+
+.task-list {
+  list-style: none;
+  padding: 0;
+}
+
+.task-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgb(248, 226, 226);
+  margin-bottom: 8px;
+  padding: 10px;
+  border-radius: 4px;
+  border: 1px solid #ddd;
+}
+
+.task-item .meta { color: gray; font-size: 0.9em; }
+.error { color: red; }
+.tab[aria-selected="true"] {
+  background: #3e4348;
+  color: white;
+}
+
+.tab {
+  border: none;
+  background: #eee;
+  padding: 8px 12px;
+  margin-right: 5px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.task-item .meta {
+  font-size: 13px;
+  color: #161111;
+  margin-top: 4px;
+  font-style: italic;
+}
+
+.task-item span.meta {
+  display: inline-block;
+  padding: 5px 10px;
+  border-radius: 15px;
+  font-weight: 500;
+  text-transform: capitalize;
+  letter-spacing: 0.5px;
+  margin-right: 10px;
+}
+
+.task-item strong {
+  display: block;
+  font-size: 16px;
+  color: #060606;
+  font-weight: 600;
+  margin-bottom: 4px;
+  letter-spacing: 0.3px;
+  font-style: italic;
+}
+
+.task-item button {
+  padding: 6px 12px;
+  border: none;
+  background-color: #b94545;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 13px;
+  margin-left: 8px;
+}
+
+.task-item button:hover {
+  background-color: #1e1e23;
+}
+
+.task-item button:disabled {
+  background-color: #181430;
+  cursor: default;
+}
+
